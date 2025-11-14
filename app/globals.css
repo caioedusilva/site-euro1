@@ -1,0 +1,206 @@
+@import 'tailwindcss';
+
+:root {
+  /* PALETA OFICIAL EUROTREINO - Preto, Cinza, Verde Neon, Azul Royal */
+  /* Backgrounds principais */
+  --background: #000000; /* Preto absoluto */
+  --foreground: #FFFFFF; /* Branco */
+  
+  /* Cards e containers */
+  --card: #1A1A1A; /* Cinza escuro */
+  --card-foreground: #FFFFFF;
+  
+  /* Popovers */
+  --popover: #1A1A1A;
+  --popover-foreground: #FFFFFF;
+  
+  /* Azul Royal primário */
+  --primary: #0A39FF; /* Azul royal */
+  --primary-foreground: #FFFFFF;
+  
+  /* Secundário */
+  --secondary: #2C2C2C; /* Cinza médio */
+  --secondary-foreground: #FFFFFF;
+  
+  /* Muted */
+  --muted: #2C2C2C;
+  --muted-foreground: #A0A0A0;
+  
+  /* Verde Neon Eurotreino - COR DESTAQUE */
+  --accent: #39FF14; /* Verde neon oficial */
+  --accent-foreground: #000000;
+  
+  /* Variações de neon */
+  --neon-primary: #39FF14; /* Verde neon padrão */
+  --neon-bright: #7CFF3F; /* Verde neon claro para hover */
+  --neon-accent: #2EDC2E; /* Verde neon escuro para estados ativos */
+  
+  /* Destructive */
+  --destructive: #FF3B30;
+  --destructive-foreground: #FFFFFF;
+  
+  /* Bordas e inputs */
+  --border: #2C2C2C;
+  --input: #1A1A1A;
+  --ring: #39FF14;
+  
+  /* Charts */
+  --chart-1: #39FF14; /* Verde neon */
+  --chart-2: #0A39FF; /* Azul royal */
+  --chart-3: #7CFF3F; /* Neon claro */
+  --chart-4: #2EDC2E; /* Neon escuro */
+  --chart-5: #FFFFFF; /* Branco */
+  
+  /* Radius - bordas de 4-8px conforme especificação */
+  --radius: 0.5rem; /* 8px */
+  
+  /* Sidebar */
+  --sidebar: #1A1A1A;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #0A39FF;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #39FF14;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #2C2C2C;
+  --sidebar-ring: #39FF14;
+}
+
+.dark {
+  /* Dark mode mantém o tema oficial Eurotreino */
+  --background: #000000;
+  --foreground: #FFFFFF;
+  --card: #1A1A1A;
+  --card-foreground: #FFFFFF;
+  --popover: #1A1A1A;
+  --popover-foreground: #FFFFFF;
+  --primary: #0A39FF;
+  --primary-foreground: #FFFFFF;
+  --secondary: #2C2C2C;
+  --secondary-foreground: #FFFFFF;
+  --muted: #2C2C2C;
+  --muted-foreground: #A0A0A0;
+  --accent: #39FF14;
+  --accent-foreground: #000000;
+  --neon-primary: #39FF14;
+  --neon-bright: #7CFF3F;
+  --neon-accent: #2EDC2E;
+  --destructive: #FF3B30;
+  --destructive-foreground: #FFFFFF;
+  --border: #2C2C2C;
+  --input: #1A1A1A;
+  --ring: #39FF14;
+  --chart-1: #39FF14;
+  --chart-2: #0A39FF;
+  --chart-3: #7CFF3F;
+  --chart-4: #2EDC2E;
+  --chart-5: #FFFFFF;
+  --sidebar: #1A1A1A;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #0A39FF;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #39FF14;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #2C2C2C;
+  --sidebar-ring: #39FF14;
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  
+  /* Mapeamento das cores oficiais */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  
+  /* Variações de neon */
+  --color-neon-primary: var(--neon-primary);
+  --color-neon-bright: var(--neon-bright);
+  --color-neon-accent: var(--neon-accent);
+  
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .text-neon {
+    color: var(--neon-primary);
+  }
+  
+  .text-neon-bright {
+    color: var(--neon-bright);
+  }
+  
+  .text-neon-accent {
+    color: var(--neon-accent);
+  }
+  
+  .bg-neon {
+    background-color: var(--neon-primary);
+  }
+  
+  .bg-neon-bright {
+    background-color: var(--neon-bright);
+  }
+  
+  .bg-neon-accent {
+    background-color: var(--neon-accent);
+  }
+  
+  .border-neon {
+    border-color: var(--neon-primary);
+  }
+  
+  .hover\:bg-neon-bright:hover {
+    background-color: var(--neon-bright);
+  }
+  
+  .hover\:text-neon-bright:hover {
+    color: var(--neon-bright);
+  }
+  
+  .hover\:border-neon-bright:hover {
+    border-color: var(--neon-bright);
+  }
+}
